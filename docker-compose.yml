@@ -1,0 +1,7 @@
+services:
+  status:
+    build: .
+    image: kpihx-status
+    container_name: status
+    ports:
+      - 9000:9000
